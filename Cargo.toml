@@ -1,7 +1,6 @@
 [package]
-name =  "z_custom_overrides"
+name = "z_custom_overrides"
 version = "0.1.0"
-authors = ["jam1garner <jam1.mcleod@hotmail.com>"]
 edition = "2018"
 
 [package.metadata.skyline]
@@ -18,6 +17,7 @@ smashline = { git = "https://github.com/hdr-development/smashline.git" }
 
 [profile.dev]
 panic = "abort"
+
 [profile.release]
 opt-level = 'z'
 panic = "abort"
